@@ -1,0 +1,16 @@
+<!-- Heading for the registration -->
+<h1>New Developer</h1>
+
+<!--Form for developer registration -->
+<form (ngSubmit)="submitRegistrationReques()">
+  <label for="first-name">First Name:</label>
+  <input id="first-name" type="text" [value]="firstName()" (input)="firstName.set($any($event.target).value)">
+  <@if (firstName().trim().length > 0 && firstName().trim().length < 2) {
+  <div class="error">First Name must be at least 2 characters.</div>
+}
+  <label for="last-nname">Last Name:</label>
+  <input if="last-name" type="text" [value]="lastname()" (input)="lastname.set($any($event.target).value)">
+  <@if (lastname().trim().length > 0 && lastname().trim().length < 2) {
+  <div class="error">Last name must be at east 2 characters</div>
+}
+</form>
