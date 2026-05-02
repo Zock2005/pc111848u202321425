@@ -1,4 +1,6 @@
 {
-  "app.hello": "hello world",
-  "app.title": "Translation Demo"
+  "app.title": "Beer Institute",
+  "app.subtitle": "Beer Catalogue",
+  "app.a-beer": "Ale Beer",
+  "app.s-beer": "Stouts Beer"
 }

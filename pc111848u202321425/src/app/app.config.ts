@@ -1,4 +1,4 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { ApplicationConfig, Component, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter } from '@angular/router';
 
 import { provideZoneChangeDetection } from '@angular/core';
@@ -7,6 +7,8 @@ import { provideTranslateHttpLoader} from '@ngx-translate/http-loader';
 import {provideHttpClient} from '@angular/common/http';
 
 import { routes } from './app.routes';
+
+class AppComponent {}
 
 export const appConfig: ApplicationConfig = {
   providers: [
